@@ -1,5 +1,6 @@
 /**
- * Shared types, Zod schemas, and constants used across all AI brdr apps.
- * Feature contracts will be exported from here as modules are added.
+ * Shared types, Zod schemas, and constants used across all AI-brdr apps.
  */
-export {};
+export * from './common.js';
+export * from './identity.js';
+export * from './voice.js';

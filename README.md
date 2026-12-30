@@ -1,6 +1,6 @@
-# AI brdr
+# AI-brdr
 
-Personal AI assistant for Windows and Web. Local-first, privacy-focused, and built for long-term use.
+Personal AI assistant for Windows and Web. Local-first, privacy-focused, and built for long-term use. The official and only assistant name is **AI brdr** (also for voice/TTS), created by Sachin Kumar Ratour ji.
 
 ## Technology Stack
 
@@ -36,7 +36,7 @@ tests/        End-to-end tests
 
 ## Current Status
 
-Module 1 (Project Foundation) is in progress. Root workspace configuration is in place; workspace packages, dependency installation, and Git initialization are pending approval.
+Local backend (Node.js + Express + SQLite), shared API contracts, and the React/TypeScript dashboard are running with real health/readiness telemetry, an Asia/Kolkata session-start greeting, and fixed identity responses. AI conversation, voice, memory, and Windows automation are not yet implemented.
 
 ## Guiding Principles
 

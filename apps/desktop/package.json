@@ -5,7 +5,7 @@
   "type": "module",
   "main": "./dist/main/index.js",
   "scripts": {
-    "dev": "electron .",
+    "dev": "npm run build && electron .",
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc --noEmit",
     "test": "vitest run --passWithNoTests"
@@ -13,5 +13,8 @@
   "dependencies": {
     "@ai-brdr/shared": "*",
     "@ai-brdr/ui": "*"
+  },
+  "devDependencies": {
+    "electron": "^45.8.3"
   }
 }
